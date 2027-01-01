@@ -1,0 +1,42 @@
+MSSF Lookout Noncommercial License 1.0
+
+This license covers the original Lookout software, hardware design files,
+schematics, PCB layouts, CAD models, documentation, data and artwork in
+this repository, to the extent that the respective rights holders have
+authority to license them.
+
+Noncommercial use
+
+The rights holders grant you worldwide, royalty-free, nonexclusive
+permission to use, study, run, copy, modify and share the covered materials
+for noncommercial purposes only. You may use the designs to build, repair
+and modify hardware for noncommercial use.
+
+You may share original or modified copies for noncommercial purposes.
+Include this license, retain existing copyright and attribution notices,
+and identify any changes you made. The noncommercial restriction continues
+to apply to the covered materials in any modified or combined work.
+
+Commercial use
+
+Commercial use requires separate prior written permission from the
+applicable rights holders. Commercial use means using the covered materials,
+in whole or in part, for commercial advantage or monetary compensation.
+This includes using them to manufacture boards, kits or aircraft for sale,
+incorporating them into commercial products, using them in a business,
+or offering paid services based on them. Giving credit or making your
+changes publicly available does not authorize commercial use.
+
+Scope and third-party rights
+
+Third-party materials and dependencies remain subject to their own terms.
+This license does not restrict uses permitted by law without permission,
+including fair use. All rights not expressly granted are reserved.
+
+Warranty and liability
+
+The materials are provided as is, without warranties of any kind, including
+merchantability, fitness for a particular purpose and noninfringement.
+To the extent permitted by law, the rights holders are not liable for
+claims or damages arising from use of the materials or hardware built
+from them.
