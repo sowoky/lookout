@@ -1,0 +1,86 @@
+(version 1)
+# AIO r0.7 Plan B / 0.8 mm six-layer layout. Tented external vias.
+# Prototype multilayer, 1 oz outer. See ../r0.5/ROUTING.md for the inherited
+# process limits. Pin-to-pin spacing is held at 0.15 mm.
+(rule "trace width" (constraint track_width (min 0.10mm)))
+(rule "trace clearance" (constraint clearance (min 0.10mm)))
+(rule "pad separation"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+  (constraint clearance (min 0.15mm)))
+(rule "neck width" (constraint connection_width (min 0.10mm)))
+(rule "copper edge" (constraint edge_clearance (min 0.5mm)))
+(rule "hole size" (constraint hole_size (min 0.20mm) (max 6.3mm)))
+(rule "via diameter"
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.45mm)))
+(rule "via annular ring"
+  (condition "A.Type == 'Via'")
+  (constraint annular_width (min 0.125mm)))
+
+# ---------------------------------------------------------------- plated through-hole pads
+(rule "PTH drill"
+  # JLC min drill 0.15 mm; JLC recommends PTH >= 0.5 mm "to avoid soldermask or tin stuck in
+  # the hole"; design 0.5; margin +0.35 over min, 0 over the recommendation
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint hole_size (min 0.5mm) (max 6.3mm)))
+
+(rule "PTH annular ring"
+  # Multilayer reference: JLC multilayer 1 oz: recommended 0.20 mm, absolute minimum 0.15; design 0.20;
+  # margin +0.05 over min (2-layer file: 0.25)
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint annular_width (min 0.20mm)))
+
+# ---------------------------------------------------------------- non-plated holes
+(rule "NPTH drill"
+  # JLC min non-plated hole 0.50 mm; design 0.5; margin 0
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_size (min 0.5mm) (max 6.3mm)))
+
+# ---------------------------------------------------------------- hole clearances (hole wall to other copper)
+(rule "hole to copper"
+  # JLC via hole to track 0.2 mm (4-LAYER: inner via hole to copper also 0.2); design 0.25;
+  # margin +0.05 (applies to vias and anything not
+  # matched by the two rules below)
+  (constraint hole_clearance (min 0.25mm)))
+
+(rule "PTH hole to copper"
+  # JLC PTH to track minimum 0.28 mm, 0.35 recommended; 4-LAYER inner layers 0.3 mm;
+  # design 0.35 on every layer; margin +0.07 outer, +0.05 inner
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint hole_clearance (min 0.35mm)))
+
+(rule "NPTH hole to copper"
+  # JLC NPTH to track 0.2 mm; design 0.3; margin +0.1
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_clearance (min 0.3mm)))
+
+# ---------------------------------------------------------------- hole to hole (edge to edge)
+(rule "hole to hole"
+  # JLC via hole-to-hole 0.2 mm; design 0.25; margin +0.05
+  (constraint hole_to_hole (min 0.25mm)))
+
+(rule "pad hole to hole"
+  # JLC pad hole-to-hole 0.45 mm; design 0.5; margin +0.05
+  (condition "A.Type == 'Pad' || B.Type == 'Pad'")
+  (constraint hole_to_hole (min 0.5mm)))
+
+# ---------------------------------------------------------------- silkscreen
+(rule "silk text height"
+  # JLC minimum text height 1.0 mm (40 mil); design 1.0; margin 0 (legibility floor, not a fab reject)
+  (layer "?.Silkscreen")
+  (constraint text_height (min 1.0mm)))
+
+(rule "silk text stroke"
+  # JLC minimum character line width 0.15 mm, preferred width:height 1:6; design 0.15; margin 0
+  (layer "?.Silkscreen")
+  (constraint text_thickness (min 0.15mm)))
+
+(rule "silk to pad"
+  # JLC pad to silkscreen 0.15 mm; design 0.15; margin 0. KiCad runs this as the silk-to-mask
+  # test on the mask layer, so it takes no (layer "?.Silkscreen") clause (that never matches).
+  (condition "B.Type == 'Pad'")
+  (constraint silk_clearance (min 0.15mm)))
+
+(rule "AIO tented via land to pad"
+  (condition "(A.Type == 'Via' && B.Type == 'Pad') || (A.Type == 'Pad' && B.Type == 'Via')")
+  (constraint physical_clearance (min 0.35mm)))

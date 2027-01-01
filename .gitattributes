@@ -1,0 +1,7 @@
+*.kicad_pcb linguist-generated=true
+*.kicad_sch linguist-generated=true
+*.step binary
+hardware/fit.json linguist-generated=true
+web/src/board-data.ts linguist-generated=true
+web/src/prop-data.ts linguist-generated=true
+web/src/slow-data.ts linguist-generated=true

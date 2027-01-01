@@ -1,0 +1,158 @@
+{
+  "ali-3256812357228383-1503-2750": {
+    "name": "Electronic Components 1503 2750 KV, one motor",
+    "url": "https://www.aliexpress.us/item/3256812357228383.html",
+    "unit_usd": 0.94,
+    "grams": null,
+    "size_mm": [18, 18, null],
+    "cells": null,
+    "notes": "Price at four. The exact seller gives no voltage or mass. Use 2S as the bench hypothesis and 8–9 g only as a family-level planning proxy. Bell photo calls out two M1.6 holes at 10 mm centers. Base pattern, motor height and centering feature require a sample."
+  },
+  "ali-3256809864628419-1504": {
+    "name": "Toy08 generic 1504 7.4 V, one motor",
+    "url": "https://www.aliexpress.us/item/3256809864628419.html",
+    "unit_usd": 3.33,
+    "grams": null,
+    "size_mm": [null, null, null],
+    "cells": [2],
+    "notes": "7.4 V from the selected seller listing. A comparable listing reports about 10 g and 2000–2800 KV. Both figures are proxies only. Check base mount, hub, shaft, mass and loaded performance before committing parts."
+  },
+  "ali-3256808665896648-1306-cw": {
+    "name": "Motor Studio 1306 3000 KV B CW",
+    "url": "https://www.aliexpress.us/item/3256808665896648.html",
+    "unit_usd": 4.02,
+    "grams": 12,
+    "size_mm": [null, null, null],
+    "cells": [2, 3],
+    "notes": "Seller specification for one B CW motor with a 5 mm threaded prop shaft and roughly 55 mm leads. Mounting dimensions and installed nut mass are unverified."
+  },
+  "ali-3256808665896648-1306-ccw": {
+    "name": "Motor Studio 1306 3000 KV A CCW",
+    "url": "https://www.aliexpress.us/item/3256808665896648.html",
+    "unit_usd": 4.49,
+    "grams": 12,
+    "size_mm": [null, null, null],
+    "cells": [2, 3],
+    "notes": "Seller specification for one A CCW motor with the opposite 5 mm thread. Only two showed available. Mounting dimensions and installed nut mass are unverified."
+  },
+  "ali-3256813066868353-1104-4300": {
+    "name": "HOBBYMUSE 1104 4300 KV, No plug",
+    "url": "https://www.aliexpress.us/item/3256813066868353.html",
+    "unit_usd": 7.19,
+    "grams": 5.7,
+    "size_mm": [14.2, 14.2, 17.6],
+    "cells": [2, 3],
+    "notes": "Seller gives height including the 1.5 mm × 5 mm shaft, 8.5 × 8.5 mm M1.4 mount and 5.7 ± 0.1 g with wires. Seller suggests a 2.5-inch prop at 3S. Qualify the requested 3-inch prop separately."
+  },
+  "darwin-bling-1104-5000": {
+    "name": "DarwinFPV Bling 1104 5000 KV, one motor",
+    "url": "https://darwinfpv.com/products/darwinfpv-bling-series-bling-1104-5000kv-brushless-fpv-drone-motor",
+    "unit_usd": 6.99,
+    "grams": 5.9,
+    "size_mm": [null, null, null],
+    "cells": [3],
+    "notes": "Manufacturer lists 2–3 inch, 12 V rated and 9 × 9 mm M1.6 mounting. Different arm and hub fit from the older 4300 KV motor. Quote shipping and the selected pack separately."
+  },
+  "tattu-taa5503s95xt3": {
+    "name": "Tattu R-Line 1.0 3S 550 mAh XT30",
+    "url": "https://genstattu.com/ta-rl-95c-550-3s1p-xt30.html",
+    "unit_usd": 11.38,
+    "grams": 46,
+    "size_mm": [69, 19, 22],
+    "cells": [3],
+    "notes": "Standard LiPo, one battery. XT30 and JST-XHR balance. Seller-listed size, allow space for connector and lead bends. Ground shipping extra."
+  },
+  "roaring-top-445920": {
+    "name": "Roaring Top 2S 850 mAh XT30",
+    "url": "https://www.altitudehobbies.com/products/roaring-top-850mah-2s-7-4v-80c-lipo-battery",
+    "unit_usd": 9.98,
+    "grams": 52,
+    "size_mm": [66, 31, 13.7],
+    "cells": [2],
+    "notes": "Standard LiPo, one battery. XT30 and JST-XH balance. Weight includes leads, plug and case. Colorado stock shown. Ground shipping quoted by address."
+  },
+  "cnhl-85702g3": {
+    "name": "CNHL MiniStar 2S 850 mAh 70C XT30U",
+    "url": "https://chinahobbyline.com/collections/lipo-battery-for-rc4wd-rc-cars/products/cnhl-ministar-series-850mah-7-4v-2s-70c-lipo-battery-with-xt30-plug?variant=42646864855254",
+    "unit_usd": 7.29,
+    "grams": 58,
+    "size_mm": [60, 30, 17],
+    "cells": [2],
+    "notes": "Per-battery allocation at $14.58 for two in the US selection. Standard LiPo, XT30U and JST-XH balance. Seller states about ±5 g and 1–5 mm dimensional variation."
+  },
+  "cnhl-851502g3": {
+    "name": "CNHL MiniStar 2S 850 mAh 150C XT30U",
+    "url": "https://chinahobbyline.com/collections/us-warehouse/products/2-packs-cnhl-ministar-850mah-2s-150c-xt30",
+    "unit_usd": 10.99,
+    "grams": 53,
+    "size_mm": [61, 30, 15.5],
+    "cells": [2],
+    "notes": "Per-battery allocation at $21.98 for two in US stock. Standard LiPo, XT30U and JST-XH balance. Seller states about ±5 g and 1–5 mm dimensional variation."
+  },
+  "cnhl-65703g": {
+    "name": "CNHL MiniStar 3S 650 mAh 70C XT30U",
+    "url": "https://chinahobbyline.com/products/cnhl-ministar-series-650mah-11-1v-3s-70c-lipo-battery-with-xt30-plug",
+    "unit_usd": 9.99,
+    "grams": 70,
+    "size_mm": [58, 30, 22],
+    "cells": [3],
+    "notes": "Per-battery allocation at $19.98 for the advertised two-pack in the US selection. The product specification block says one pack, while the title and images say two. Verify package contents before counting the second pack. XT30U and JST-XH balance. Recalculate AUW with this battery."
+  },
+  "flywoo-fw19003589": {
+    "name": "Flywoo Explorer BAK P45D 21700 2S1P 4500 mAh Li-ion XT30UP",
+    "sku": "FW19003589", "model_id": "P45D",
+    "url": "https://flywoo.net/products/flywoo-explorer-molicell-p45b-21700-2s1p-4500mah-lionpack-battery",
+    "unit_usd": 17.99, "grams": 146, "size_mm": [75, 47, 25.5],
+    "cells": [2], "nominal_v": 7.2, "listing_v": 7.4, "full_v": 8.4,
+    "balance_connector": "JST-XH2.54-3P",
+    "notes": "First-round 4-inch pack. Check P45D by SKU despite P45B in the URL. Use 3.6 V per cell for nominal energy. No measured pack Wh or current limit."
+  },
+  "flywoo-fw19003595": {
+    "name": "Flywoo Explorer Molicel P30B 18650 2S1P 3000 mAh Li-ion XT30UP",
+    "sku": "FW19003595", "model_id": "P30B",
+    "url": "https://flywoo.net/products/flywoo-explorer-molicell-p30b-18650-2s1p-3000mah-lionpack-battery",
+    "unit_usd": 17.99, "grams": 100, "size_mm": [70, 41, 22.5],
+    "cells": [2], "nominal_v": 7.2, "listing_v": 7.4, "full_v": 8.4,
+    "balance_connector": "JST-XH2.54-3P",
+    "notes": "Lighter 2S alternative with the same XT30 interface. Fit its own protector and verify the actual connector, polarity and pack under load."
+  },
+  "turnigy-9067110009": {
+    "name": "Turnigy Shorty 2S 2200 mAh 30C LiPo T-plug",
+    "url": "https://hobbyking.com/turnigy-2200mah-2s-7-4v-30c-shorty-t-plug.html?stock_id=8",
+    "unit_usd": 6.99,
+    "grams": 96,
+    "size_mm": [75, 33, 19],
+    "cells": [2],
+    "nominal_v": 7.4,
+    "balance_connector": "JST-XH",
+    "sku": "9067110009", "model_id": "Shorty", "full_v": 8.4,
+    "notes": "Alternate 2S pack. Use a removable male T-plug to female XT30 adapter on the pack side. Global stock on 2026-12-27. LA sold out. Check pack label, adapter polarity, mass and retention."
+  },
+  "admiral-epr13002x6": {
+    "name": "Admiral 2S 1300 mAh 30C LiPo XT60",
+    "url": "https://motionrc.com/products/admiral-1300mah-2s-7-4v-30c-lipo-battery-with-xt60-connector-epr13002x6",
+    "unit_usd": 10.99,
+    "grams": 72,
+    "size_mm": [71, 35, 14],
+    "cells": [2],
+    "notes": "One battery, Motion RC in-stock US offer. Manufacturer lists 30C, 16 AWG and JST-XH balance. Allow for on-aircraft XT60 mate mass and lead clearance. Ground shipping extra."
+  },
+  "cnhl-85703g3": {
+    "name": "CNHL MiniStar 3S 850 mAh 70C XT30U",
+    "url": "https://chinahobbyline.com/products/cnhl-ministar-series-850mah-11-1v-3s-70c-lipo-battery-with-xt30-plug",
+    "unit_usd": 12.99,
+    "grams": 80,
+    "size_mm": [62, 30, 25],
+    "cells": [3],
+    "notes": "Per-battery allocation at $25.98 for two in US selection. XT30U and JST-XH balance. Seller states about ±5 g and 1–5 mm dimensional variation. Ground shipping extra."
+  },
+  "powerpackhub-eve-30p-2s1p-xt30": {
+    "name": "PowerPackHub EVE 30P 2S1P 3000 mAh Li-ion XT30",
+    "url": "https://powerpackhub.com/products/eve-18650-30p-2s-7-4v-3000mah-rc-battery-t-plug-xt30-xt60",
+    "unit_usd": null,
+    "grams": 100,
+    "size_mm": [69, 37, 19],
+    "cells": [2],
+    "notes": "Seller lists approximate mass and a $26.98 default T-Plug offer. Exact XT30 price and US delivery unverified. Balance lead included. EVE cell nominal voltage is 3.6 V. Measure usable energy at loaded cutoff and limit sustained pack current to the weakest component."
+  }
+}

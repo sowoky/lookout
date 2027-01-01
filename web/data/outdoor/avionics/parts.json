@@ -1,0 +1,259 @@
+{
+  "radiomaster_xr2_2400_fcc": {
+    "url": "https://radiomasterrc.com/products/xr2-nano-2-4ghz-expresslrs-receiver",
+    "unit_usd": 9.99,
+    "grams": 0.8,
+    "size_mm": [16, 12, 6],
+    "supply_v": 5,
+    "max_ma": null,
+    "telemetry_rf_mw": 10,
+    "notes": "Both sizes. Integral 2.4 GHz tower antenna. FCC ID 2BBP3-XR2. GetFPV US retail $12.99. Reserved 300 mA for engineering rail budget only."
+  },
+  "radiomaster_xr1_2400_fcc": {
+    "url": "https://radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver",
+    "unit_usd": 11.99,
+    "grams": 1.0,
+    "size_mm": [20, 13, 3],
+    "supply_v": 5,
+    "max_ma": null,
+    "telemetry_rf_mw": 100,
+    "notes": "Fallback for antenna placement or telemetry. Select 2.4GHz antenna and FCC domain. Weight and dimensions exclude included remote antenna. FCC ID 2BBP3-XR1. RaceDayQuads US retail $15.99. Reserved 300 mA for engineering rail budget only."
+  },
+  "betafpv_lite_flat_2400_v12": {
+    "url": "https://betafpv.com/products/elrs-lite-receiver",
+    "unit_usd": 8.99,
+    "grams": 0.46,
+    "size_mm": [11, 10, 3],
+    "supply_v": 5,
+    "max_ma": null,
+    "notes": "Retail price comparison for one flat ceramic antenna receiver. Exact FCC authorization unverified. The $1 saving over XR2 excludes shipping."
+  },
+  "happymodel_ep_series_ali_1005004945752387": {
+    "url": "https://www.aliexpress.com/item/1005004945752387.html",
+    "unit_usd": null,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": 5,
+    "max_ma": null,
+    "notes": "AliExpress mixed EP1/EP2/EP1 Dual listing. PriceArchive saw $14.09 cheapest variant on December 13, 2026. Variant, delivered price and FCC authorization unverified. EP2 TCXO spec proxy is 0.44 g and 10 x 10 x 6 mm."
+  },
+  "bn220_ali_3256812314044846": {
+    "url": "https://www.aliexpress.us/item/3256812314044846.html",
+    "unit_usd": 8.85,
+    "grams": 5.3,
+    "size_mm": [22, 20, 6],
+    "supply_v": 5,
+    "max_ma": null,
+    "notes": "Signed-out US item price for the selected 1PCS BN-220 GPS. Shipping unverified. Dimensions, mass and typical 50 mA acquisition are Beitian BN-220 family proxies. Verify exact module identity and UBX or NMEA behavior at usable update rate."
+  },
+  "flywoo_gm10_mini_v3_qmc5883l": {
+    "url": "https://flywoo.net/products/goku-gm10-mini-v3-gps-w-compass",
+    "unit_usd": 17.99,
+    "grams": 4.1,
+    "size_mm": [18, 18, 4.8],
+    "supply_v": 5,
+    "max_ma": null,
+    "notes": "One M10050 GNSS with QMC5883L compass, UART plus I2C. Vendor identifies six signal/power connections even though one comparison row says four. Verify harness and orientation from actual unit. Typical maximum draw unpublished."
+  },
+  "flywoo_gm10_nano_v31_gps": {
+    "url": "https://flywoo.net/products/goku-gm10-nano-v3.1-gps",
+    "unit_usd": 17.09,
+    "grams": 2.5,
+    "size_mm": [12, 16, 4.5],
+    "supply_v": 5,
+    "max_ma": null,
+    "notes": "One GPS-only M10050 receiver. Accepts 3.3 to 5 V and includes four-pin cable. Vendor family table dimensions, check plug clearance."
+  },
+  "hglrc_m100_5883p_ali_3256813617321138": {
+    "url": "https://www.aliexpress.us/item/3256813617321138.html",
+    "unit_usd": 16.89,
+    "grams": 7.73,
+    "size_mm": [21, 21, 8.02],
+    "supply_v": 5,
+    "max_ma": null,
+    "notes": "Signed-out US item price for selected M100-5883P, 20 available and $5.33 shipping before tax at observation. HGLRC M100-5883 family dimensions and mass are physical proxies. QMC5883P uses a different driver and I2C address than the L variant."
+  },
+  "wavgat_c3_supermini": {
+    "url": "https://wavgat.com/product/esp32-c3-supermini-development-board-wifi-bluetooth-5-0-type-c-usb-risc-v-iot-module/",
+    "sku": "30S06",
+    "unit_usd": 1.50,
+    "size_mm": [23, 18, 4],
+    "notes": "WAVGAT 8304. Controller central for BLE or one at each end with ESP-NOW. USB-C input on handset. Check supply transients, antenna placement and exact variant. Shipping unquoted."
+  },
+  "wavgat_s3_cam": {
+    "url": "https://wavgat.com/product/esp32-s3-cam-development-board-with-ov2640-camera-module-wifi-bluetooth-usb-c-interface-for-image-acquisition-video-monitoring-iot-project-diy/?attribute_module-version=Not+Soldered",
+    "sku": "WAV576",
+    "unit_usd": 7.34,
+    "supply_v": 3.3,
+    "notes": "WAVGAT variant 9506, unsoldered ESP32-S3-CAM with OV2640. Price is promotional, regular $7.80. Vendor specifies DC 3.3 V. Camera supply is separate and unpriced."
+  },
+  "ebyte_e108_gn03d": {
+    "url": "https://www.robotshop.com/products/ebyte-e108-gn03d-gps-bds-gnss-glonass-module-gnss-multi-mode-satellite-positioning-and-navigation-module",
+    "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/da5fb9b0b88cc279789f4b87fcf03ef2.pdf?productCode=C42379193",
+    "unit_usd": 4.03,
+    "grams": 7.9,
+    "size_mm": [20, 22, 7.8],
+    "supply_v": 3.3,
+    "listed_ma": 24,
+    "max_ma": null,
+    "notes": "RobotShop US, 100 in stock, EBYTE marketplace seller. Includes antenna. Use separate compass. SH 1.0 mm 6-pin. Default 1 Hz NMEA. Configure baud and 5 or 10 Hz and verify fresh fixes. Use 3.3 V given the conflicting upper voltage specifications. Different connector and supply from r0.2 J5."
+  },
+  "flywoo_sh6_cable_pair": {
+    "url": "https://www.flywoo.net/products/flywoo-2pcs-jst-sh-1.0mm-6pins-6p-to-6p-o3-flight-controller-connection-cable",
+    "unit_usd": 1.50,
+    "pack_qty": 2,
+    "length_mm": 100,
+    "notes": "Budget a 6-position SH pigtail for each EBYTE, one per cut cable. List price per pair, $1.35 promotion. Confirm the plain end mates and verify every conductor. The original O3 pin order is unsuitable. Omit if the module includes a usable lead."
+  },
+  "quescan_an182_qmc5883l": {
+    "url": "https://www.aliexpress.us/item/3256809818236262.html",
+    "variant": "AN182",
+    "datasheet": "https://ae-pic-a1.aliexpress-media.com/kf/S88c6d6e7a8714577830fd8dc7d690817q.jpg",
+    "unit_usd": 13.75,
+    "standard_shipping_usd": {"1": 5.87, "2": 6.27, "5": 7.47, "10": 9.62},
+    "grams": 7.5,
+    "size_mm": [18, 18, 6.7],
+    "supply_v": 5,
+    "listed_ma": 30,
+    "max_ma": null,
+    "notes": "Quescan Store, signed-out US prices, AN182 selected at each quantity, 437 available. The $11 AN181 omits the compass. Seller data sheet AN182-01 lists UBX-M10050-KB, UBX, QMC5883L and 3.3–5 V input. Check silicon, pad order, data and pull-up levels, 10 Hz cadence, heading and hold. Shipping covers the entire listed quantity at the displayed destination."
+  },
+  "micoair_m10g_5883": {
+    "url": "https://store.micoair.com/product/m9-m10-gps-module/?vid=3226",
+    "datasheet": "https://micoair.com/gps_m10g-5883/",
+    "unit_usd": 13.99,
+    "grams": 7,
+    "size_mm": [20, 20, 7.8],
+    "supply_v": 5,
+    "listed_ma": 30,
+    "max_ma": null,
+    "notes": "Alternative rated to 5 Hz with M10050, UBX-PVT and QMC5883L. Revisit fit and update rate before substituting."
+  },
+  "quescan_m10_ali_3256813048788173": {
+    "url": "https://www.aliexpress.us/item/3256813048788173.html",
+    "unit_usd": 13.69,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Selected AN122 GPS Compass, $5.49 listed shipping. $11.42 applies to AN121 GPS alone. Seller showed zero sales. Exact dimensions, weight and signal levels unverified."
+  },
+  "s25_analog_aio_ali_3256810559540947": {
+    "url": "https://www.aliexpress.us/item/3256810559540947.html",
+    "unit_usd": 18.89,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Signed-out US price for selected 1PC S25 600TVL camera and 48-channel 25 mW analog VTX. Shipping, reliable electrical spec and FCC authorization unverified. Price comparator only."
+  },
+  "fatshark_fsv2461_fcc": {
+    "url": "https://www.ebay.com/itm/191819840490",
+    "unit_usd": 29.0,
+    "grams": 19,
+    "size_mm": [39, 26, 14],
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Optional legacy 5.8 GHz analog VTX FCC ID 2ABYQFSV2461. Enclosure only, fixed antenna adds 44 mm. 6 to 17 V pack input, 75 mA typical at 7.4 V before camera. Verify usable low-pack voltage and same-host co-location. Stock includes fixed antenna, budget camera and harness separately."
+  },
+  "betafpv_air_43_ntsc": {
+    "url": "https://betafpv.com/products/air-camera?variant=43852804980870",
+    "unit_usd": 9.99,
+    "grams": 1.48,
+    "size_mm": [11, 13, 12.5],
+    "supply_v": 5,
+    "listed_ma": 60,
+    "max_ma": null,
+    "notes": "4:3 NTSC 01060023_2 camera only. Separate transmitter and viewer required."
+  },
+  "runcam_nano4_ntsc": {
+    "url": "https://runcam.com/products/runcam-nano-4-ntsc-only",
+    "unit_usd": 19.99,
+    "grams": 2.9,
+    "size_mm": [14, 14, 14],
+    "supply_v": 5,
+    "max_ma": null,
+    "notes": "Composite video camera only, SKU NANO4-N. 160 mA typical at 5 V. Use with compatible NTSC transmitter."
+  },
+  "runcam_thumb_1080p60": {
+    "url": "https://www.defiancerc.com/products/runcam-thumb-fpv-action-camera-1080p-60fps",
+    "unit_usd": 34.95,
+    "grams": 9.8,
+    "size_mm": [52, 13, 19.5],
+    "supply_v": 5,
+    "max_ma": null,
+    "notes": "Onboard 1080p recording to microSD, card sold separately. Independent sample drew about 280 mA while recording. Use filtered 5 V provision and account for mount/harness."
+  },
+  "radiomaster_t8l_elrs_m2_fcc": {
+    "url": "https://radiomasterrc.com/products/t8l-radio-controller",
+    "unit_usd": 34.99,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Shared ground transmitter, screenless Mode 2, select FCC. Match label to equipment grant. Needs two 18650 cells, 6.0 to 8.4 V operating input."
+  },
+  "radiomaster_pocket_elrs_m2_fcc": {
+    "url": "https://radiomasterrc.com/products/pocket-radio-controller-m2?variant=46486346170560",
+    "unit_usd": 71.50,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Shared ground upgrade. Mode 2 Charcoal ELRS FCC with EdgeTX display. Two 18650 cells sold separately. Check label against applicable equipment grant."
+  },
+  "radiomaster_18650_3200_pair": {
+    "url": "https://motionrc.com/products/radiomaster-3200mah-3-7v-18650-li-ion-battery-2-pack-hp0157-18650-3200",
+    "unit_usd": 13.39,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "One shared two-cell pack for the ground transmitter. Each cell is 3.7 V nominal."
+  },
+  "skyrc_b6neo_sk_100198": {
+    "url": "https://www.progressiverc.com/products/skyrc-b6neo",
+    "unit_usd": 39.99,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Shared 1 to 6S balance charger. Uses USB-C PD at 12 to 20 V or 10 to 28 V DC at the XT60 input. Power source, cable and XT30 charge adapter budgeted separately."
+  },
+  "pyrodrone_xt60f_xt30m_charge_adapter": {
+    "url": "https://pyrodrone.com/products/xt60-to-xt30-charge-adapter",
+    "unit_usd": 2.99,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Shared ground charge adapter. Select XT60 female to XT30 male. Flight pack balance lead still plugs into the balance port."
+  },
+  "anker_a2147_nano_30w_pd": {
+    "url": "https://www.anker.com/products/a2147?variant=42089534783638",
+    "unit_usd": 15.99,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Optional ground supply if needed. Fixed USB-C PD 15 V 2 A and 20 V 1.5 A profiles. USB-C cable separate."
+  },
+  "anker_a8752_usb_c_cable_pair": {
+    "url": "https://www.anker.com/products/a8752?variant=37438640455830",
+    "unit_usd": 9.99,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Optional shared ground USB-C to USB-C cable sold as two-pack, 60 W rated."
+  },
+  "emax_transporter2_analog_dvr": {
+    "url": "https://shop.emax-usa.com/collections/top-selling/products/transporter-2-analog-fpv-goggles-w-dvr-and-removable-screen",
+    "unit_usd": 98.99,
+    "grams": null,
+    "size_mm": null,
+    "supply_v": null,
+    "max_ma": null,
+    "notes": "Optional shared analog 5.8 GHz ground monitor/goggles. Built-in battery and detachable screen, DVR card extra."
+  }
+}

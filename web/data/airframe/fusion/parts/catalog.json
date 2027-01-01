@@ -1,0 +1,242 @@
+{
+  "motors": [
+    {
+      "id": "1306",
+      "name": "Motor Studio 1306",
+      "diameter": 17,
+      "height": 16,
+      "key": "Motors/1306"
+    },
+    {
+      "id": "1503",
+      "name": "Budget 1503",
+      "diameter": 18,
+      "height": 12,
+      "key": "Motors/1503"
+    },
+    {
+      "id": "a10",
+      "name": "Hacker A10-15S",
+      "diameter": 21,
+      "height": 21,
+      "key": "Motors/a10"
+    },
+    {
+      "id": "x2204",
+      "name": "SunnySky X2204",
+      "diameter": 27,
+      "height": 20.5,
+      "key": "Motors/x2204"
+    },
+    {
+      "id": "x2208",
+      "name": "SunnySky X2208",
+      "diameter": 27.5,
+      "height": 27.5,
+      "key": "Motors/x2208"
+    },
+    {
+      "id": "aquila",
+      "name": "BETAFPV Aquila20 1103",
+      "diameter": 13.6,
+      "height": 9,
+      "key": "Motors/aquila"
+    },
+    {
+      "id": "geprc",
+      "name": "GEPRC GR1105",
+      "diameter": 14,
+      "height": 12,
+      "key": "Motors/geprc"
+    },
+    {
+      "id": "ex1404",
+      "name": "HappyModel EX1404",
+      "diameter": 18,
+      "height": 13,
+      "key": "Motors/ex1404"
+    }
+  ],
+  "packs": [
+    {
+      "id": "gnb450",
+      "name": "GNB 450",
+      "width": 17,
+      "length": 66,
+      "height": 13,
+      "key": "Packs/gnb450"
+    },
+    {
+      "id": "gnb550",
+      "name": "GNB 550",
+      "width": 25,
+      "length": 48,
+      "height": 14.5,
+      "key": "Packs/gnb550"
+    },
+    {
+      "id": "rt850",
+      "name": "Roaring Top 850",
+      "width": 31,
+      "length": 66,
+      "height": 13.7,
+      "key": "Packs/rt850"
+    },
+    {
+      "id": "ol1300",
+      "name": "Overlander 1300",
+      "width": 33,
+      "length": 69,
+      "height": 14,
+      "key": "Packs/ol1300"
+    },
+    {
+      "id": "p30b",
+      "name": "Flywoo Molicel P30B",
+      "width": 41,
+      "length": 70,
+      "height": 22.5,
+      "key": "Packs/p30b"
+    },
+    {
+      "id": "p45d",
+      "name": "Flywoo BAK P45D",
+      "width": 47,
+      "length": 75,
+      "height": 25.5,
+      "key": "Packs/p45d"
+    }
+  ],
+  "half": 2.3,
+  "props": [
+    {
+      "diameter": 40,
+      "blades": 2,
+      "pitch": null,
+      "motor": "aquila",
+      "spanX": 73,
+      "spanY": 63,
+      "propZ": 11.3,
+      "key": "Props/D40mm",
+      "sweep": "Sweeps/D40mm"
+    },
+    {
+      "diameter": 55.9,
+      "pitch": 1.8,
+      "blades": 3,
+      "motor": "aquila",
+      "spanX": 87,
+      "spanY": 83,
+      "propZ": 11.3,
+      "key": "Props/D55.9mm",
+      "sweep": "Sweeps/D55.9mm"
+    },
+    {
+      "diameter": 76.2,
+      "pitch": 1.6,
+      "blades": 2,
+      "motor": "geprc",
+      "spanX": 102,
+      "spanY": 92,
+      "propZ": 16,
+      "key": "Props/D76.2mm",
+      "sweep": "Sweeps/D76.2mm"
+    },
+    {
+      "diameter": 101.6,
+      "pitch": 2.4,
+      "blades": 2,
+      "motor": "ex1404",
+      "spanX": 132,
+      "spanY": 122,
+      "propZ": 17,
+      "key": "Props/D101.6mm",
+      "sweep": "Sweeps/D101.6mm"
+    },
+    {
+      "diameter": 127,
+      "blades": 2,
+      "pitch": 4.1,
+      "motor": "1503",
+      "spanX": 169,
+      "spanY": 139,
+      "propZ": 14.3,
+      "key": "Props/D127mm",
+      "sweep": "Sweeps/D127mm"
+    },
+    {
+      "diameter": 139.7,
+      "pitch": 2.5,
+      "blades": 2,
+      "motor": "1503",
+      "spanX": 177,
+      "spanY": 160,
+      "propZ": 18,
+      "key": "Props/D139.7mm",
+      "sweep": "Sweeps/D139.7mm"
+    },
+    {
+      "diameter": 152.4,
+      "pitch": 3.1,
+      "blades": 2,
+      "motor": "1503",
+      "spanX": 183,
+      "spanY": 165,
+      "propZ": 18,
+      "key": "Props/D152.4mm",
+      "sweep": "Sweeps/D152.4mm"
+    },
+    {
+      "diameter": 177.8,
+      "blades": 2,
+      "pitch": 4,
+      "motor": "a10",
+      "spanX": 208.4,
+      "spanY": 190.4,
+      "propZ": 26,
+      "key": "Props/D177.8mm",
+      "sweep": "Sweeps/D177.8mm"
+    },
+    {
+      "diameter": 203.2,
+      "blades": 2,
+      "pitch": 3.8,
+      "motor": "x2204",
+      "spanX": 233.79999999999998,
+      "spanY": 215.79999999999998,
+      "propZ": 25.5,
+      "key": "Props/D203.2mm",
+      "sweep": "Sweeps/D203.2mm"
+    },
+    {
+      "diameter": 228.6,
+      "blades": 2,
+      "pitch": 3.8,
+      "motor": "x2204",
+      "spanX": 259.2,
+      "spanY": 241.2,
+      "propZ": 25.5,
+      "key": "Props/D228.6mm",
+      "sweep": "Sweeps/D228.6mm"
+    },
+    {
+      "diameter": 254,
+      "blades": 2,
+      "pitch": 3.8,
+      "motor": "x2208",
+      "spanX": 284.6,
+      "spanY": 266.6,
+      "propZ": 32.5,
+      "key": "Props/D254mm",
+      "sweep": "Sweeps/D254mm"
+    }
+  ],
+  "start": {
+    "diameter": 152.4,
+    "motor": "1503",
+    "pack": "p30b",
+    "packY": -3,
+    "seatZ": 3.75,
+    "boardZ": -12.6
+  }
+}

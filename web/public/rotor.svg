@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-22 -22 44 44">
+  <defs><path id="v" d="M-2-4C-3-10-7-17-4-20Q0-23 9-19C12-15 6-7 2-4Z"/></defs>
+  <g fill="#ff713b" transform="rotate(35)"><use href="#v"/><use href="#v" transform="rotate(90)"/><use href="#v" transform="rotate(180)"/><use href="#v" transform="rotate(270)"/><circle r="3.2"/></g>
+</svg>
